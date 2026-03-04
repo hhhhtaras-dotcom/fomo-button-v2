@@ -1,0 +1,21 @@
+{
+  "gameState": {
+    "pot": 0,
+    "price": 0.00001,
+    "deadline": 1772727067410,
+    "snipers": [],
+    "grinders": [],
+    "totalClicks": 0,
+    "lastWallet": null,
+    "leaderMessage": {
+      "text": "Focus. Click. Win.",
+      "wallet": null
+    },
+    "ended": false,
+    "ethPrice": 2500
+  },
+  "clickCounts": {},
+  "clickHistory": [],
+  "nicknames": {},
+  "chatHistory": []
+}

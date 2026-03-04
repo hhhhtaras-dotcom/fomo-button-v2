@@ -1,0 +1,21 @@
+{
+  "name": "fomo-button-v2",
+  "version": "1.0.0",
+  "description": "FOMO BUTTON — last click wins the pot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "esbuild wallet-connector.js --bundle --outfile=public/wallet-bundle.js --minify --platform=browser"
+  },
+  "dependencies": {
+    "@reown/appkit": "^1.8.18",
+    "@reown/appkit-adapter-ethers": "^1.8.18",
+    "esbuild": "^0.27.3",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
